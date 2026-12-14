@@ -1,0 +1,28 @@
+LOST & FOUND PORTAL - REGRESSION TEST REPORT
+========================================================================
+Application URL: http://127.0.0.1:5500
+Date/Time: 08-10-2026 17:13:57
+
+Test ID   Test Case                       Expected    Actual      Result    
+----------------------------------------------------------------------------
+RT-01     Home Page                       200         200         PASS      
+RT-02     Stylesheet                      200         200         PASS      
+RT-03     JavaScript                      200         200         PASS      
+RT-04     Browse Application              200         200         PASS      
+RT-05     Report Lost Application         200         200         PASS      
+RT-06     Report Found Application        200         200         PASS      
+RT-07     Dashboard Application           200         200         PASS      
+RT-08     Claims Application              200         200         PASS      
+RT-09     Notifications Application       200         200         PASS      
+RT-10     Profile Application             200         200         PASS      
+RT-11     Admin Application               200         200         PASS      
+RT-12     Invalid Resource                404         404         PASS      
+
+========================================================================
+REGRESSION TEST SUMMARY
+========================================================================
+Total Tests : 12
+Passed      : 12
+Failed      : 0
+Errors      : 0
+Overall Result: PASS

@@ -1,0 +1,10 @@
+{
+  "name": "lostfound-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Campus lost-and-found portal (static prototype)",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  }
+}
